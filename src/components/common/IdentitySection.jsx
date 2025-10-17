@@ -1,3 +1,6 @@
+import deuxAnanasImg from "../../assets/images/deuxananas.png";
+import souligneImg from "../../assets/souligne.png";
+
 export default function IdentitySection() {
   return (
     <section className="relative bg-[linear-gradient(180deg,rgba(36,112,23,0.1)0%,rgba(36,112,23,0)100%)] text-[#255135] w-full mx-auto px-6 py-10 font-[Nunito]">
@@ -12,37 +15,36 @@ export default function IdentitySection() {
       <div className="max-w-4xl mx-auto">
         <div className="relative bg-[#2470171A] rounded-xl overflow-hidden">
           {/* Ligne verte décorative en haut */}
-          <div className="absolute top-0 left-0 right-0 h-1 bg-[#247017]"></div>
 
           <div className="flex flex-col sm:flex-row items-center sm:items-start p-6 sm:p-8">
             {/* Section texte */}
-            <section className="flex-1 text-center sm:text-left">
-              <div className="flex flex-row m-auto items-center align-middle sm:items-start">
-                <h2 className="text-lg sm:text-xl w-fit font-semibold text-[#247017] my-auto pr-4">
+            <section className="flex-1 text-center sm:text-left mt-8">
+              <div className="flex flex-row items-center gap-4 mb-2">
+                <h2 className="text-lg sm:text-xl font-semibold  text-[#247017] whitespace-nowrap">
                   Notre identité
                 </h2>
 
-                <div className="w-full sm:w-full h-[3px] bg-[#247017] my-auto mx-auto sm:mx-0"></div>
+                <div className="w-full h-[3px] bg-[#247017]"></div>
               </div>
 
-              <p className="text-sm font-[Nunito] sm:text-base leading-relaxed text-gray-700">
-                Nous somme spécialisés dans la transformation des fruits et
-                légumes en jus et Cocktails 100% purs et propose différentes
+              <p className="text-sm font-[Nunito] sm:text-base leading-relaxed  text-gray-700">
+                “ Nous somme spécialisée dans la transformation des fruits et
+                légumes en jus et Cocktails 100% purs et propose de différentes
                 gammes pour revitaliser les cellules, booster le bien être au
                 quotidien. Avec engagement qualité, la marque{" "}
-                <span className="font-bold text-[#24880E]">Festti</span> de{" "}
+                <span className="font-bold !text-[#FF383C]">festti</span> de{" "}
                 <span className="font-bold text-[#247017]">AS GREEN</span>{" "}
-                s'impose parmi les aliments alliant plaisir, goût, et bienfaits
-                pour la santé.
+                s’impose parmi les alicaments alliant plaisir, gout, et
+                bienfaits pour la santé.
               </p>
             </section>
 
             {/* Section image */}
             <section className="flex-shrink-0">
               <img
-                src="./src/assets/images/deuxananas.png"
+                src={deuxAnanasImg}
                 alt="Ananas décoratifs"
-                className="w-10 sm:w-20 md:w-36 h-auto object-contain"
+                className="w-20  md:w-36 h-auto  object-contain"
               />
             </section>
           </div>
@@ -51,13 +53,18 @@ export default function IdentitySection() {
 
       {/*<h3 className="text-xl font-bold mb-4 text-[#247017]">AS GREEN ? c’est l’excellence du naturel !</h3>*/}
 
-      <img
-        src="./src/assets/images/devise.png"
-        alt="Devise Asgreen"
-        className="mx-auto my-4 w-1/2 sm:w-1/3 md:w-1/4 h-24"
-      />
-      <div className="max-w-4xl mx-auto text-center">
-        <p className="max-w-4xl font-[Nunito] mx-auto text-sm sm:mx-0">
+      <div className="text-center my-6">
+        <h3 className="text-[#247017] font-extrabold text-2xl sm:text-2xl md:text-2xl leading-none tracking-[.05em]">
+          AS GREEN ? c’est l’excellence du naturel !
+        </h3>
+        <img
+          src={souligneImg}
+          alt="Soulignement décoratif"
+          className="mx-auto w-1/2 sm:w-1/3 md:w-1/3 h-full"
+        />
+      </div>
+      <div className="max-w-2xl mx-auto text-center">
+        <p className="max-w-6xl font-[Nunito] mx-auto text-sm sm:mx-0">
           Nous aspirons à devenir à l’horizon 2030 le leader dans le secteur des
           boissons naturelles, en créant un impact positif sur la santé des
           consommateurs et en établissant un modèle de commerce équitable qui

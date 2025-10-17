@@ -328,7 +328,7 @@ export default function Apropos() {
           <img
             src={ananacoupe}
             alt="Ananas en fond"
-            className="absolute inset-0 w-full h-full object-cover opacity-20 -z-10"
+            className="absolute bottom-15 left-2/3 -translate-x-1/2 w-1/5 max-w-xl h-auto  z-0"
           />
           <div className="relative z-10">
             <div className="max-w-fit mt-8">
