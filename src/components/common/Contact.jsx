@@ -7,6 +7,7 @@ import cartemap from "../../assets/cartemap.png";
 export default function Contact() {
   return (
     <section
+      id="contact"
       style={{
         backgroundImage: `url(${beforefooter})`,
         backgroundSize: "cover",

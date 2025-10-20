@@ -41,25 +41,25 @@ const Certification = () => {
   ];
 
   return (
-    <section className="w-full max-w-[1312px] h-auto md:h-[506px] flex flex-col md:flex-row items-center justify-center gap-[30px] my-10 px-4">
+    <section className="w-full flex justify-center my-10 px-4">
       {/* Left Side - Image */}
-      <div className="w-full md:w-[641px] h-auto md:h-[466px] flex-shrink-0">
+      <div className="w-full max-w-6xl flex flex-col md:flex-row items-center justify-center gap-8 lg:gap-16">
         <img
           src={ananasCerti}
           alt="Ananas certification"
-          className="w-full h-full object-cover rounded-lg  border-[#74911D]"
+          className="w-full md:w-5/12 max-w-sm object-cover rounded-lg"
         />
-      </div>
 
-      {/* Right Side - Content */}
-      <div className="w-full md:w-[641px] h-auto md:h-[466px] flex flex-col justify-center gap-5">
-        <h2 className="font-nunito text-[31px] leading-none tracking-[.05em] !text-[#789103] w-full md:w-[373px]">
-          Nos certifications
-        </h2>
-        <div className="flex flex-col gap-5 w-full md:w-[601px]">
-          {certifications.map((cert, index) => (
-            <CertificationItem key={index} icon={cert.icon} text={cert.text} />
-          ))}
+        {/* Right Side - Content */}
+        <div className="w-full md:w-7/12 flex flex-col justify-center gap-5">
+          <h2 className="font-nunito text-[31px] leading-none tracking-[.05em] !text-[#789103]">
+            Nos certifications
+          </h2>
+          <div className="flex flex-col gap-5">
+            {certifications.map((cert, index) => (
+              <CertificationItem key={index} icon={cert.icon} text={cert.text} />
+            ))}
+          </div>
         </div>
       </div>
     </section>

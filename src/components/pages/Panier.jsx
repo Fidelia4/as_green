@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import produitImg from "../../assets/produit.png";
+import rondIcon from "../../assets/rond.png";
 import { Trash2 } from "lucide-react";
 // import Navbar from '../../Navbar';
 // import Footer from '../../Footer';
@@ -79,7 +80,7 @@ const Panier = () => {
     <>
       {/* <Navbar /> */}
       <div>
-        <div className="p-4 md:p-8 w-screen h-screen ">
+        <div className="p-4 md:p-8 w-full min-h-screen ">
           <div className="flex justify-between items-start mb-4">
             <div>
               <div className="w-[253px] border-b-[10px] border-[#789103] pb-2">
@@ -99,7 +100,7 @@ const Panier = () => {
           </div>
 
           <div className="flex flex-col lg:flex-row gap-8">
-            <div className="w-full lg:w-2/3 bg-white p-6 rounded-lg">
+            <div className="w-full lg:w-2/3 !bg-white p-6 rounded-lg">
               <table className="w-full">
                 <thead>
                   <tr className="text-left text-lg font-semibold text-gray-600">
@@ -108,7 +109,7 @@ const Panier = () => {
                         type="checkbox"
                         checked={allChecked}
                         onChange={handleSelectAll}
-                        className="h-5 w-5 rounded border-gray-300 text-[#247017] focus:ring-[#247017]"
+                        className="h-5 w-5 rounded border-gray-400 !text-[#247017] !focus:ring-[#247017] !bg-white"
                       />
                     </th>
                     <th className="p-3">Produit</th>
@@ -132,7 +133,7 @@ const Panier = () => {
                           type="checkbox"
                           checked={item.checked}
                           onChange={() => handleCheckboxChange(item.id)}
-                          className="h-5 w-5 rounded !border-gray-300 text-[#247017] focus:ring-[#247017]"
+                          className="h-5 w-5 rounded border-gray-400 text-[#247017] focus:ring-[#247017] !bg-[#fffffff] "
                         />
                       </td>
                       <td className="p-3">
@@ -154,25 +155,30 @@ const Panier = () => {
                         </div>
                       </td>
                       <td className="p-3">
-                        <div className="flex items-center justify-center gap-5 bg-gray-100 rounded-full p-3 h-11 w-[124px] mx-auto">
-                          <button
+                        <div className="flex items-center justify-center gap-4 !bg-[#F3F9F2] w-fit px-3 py-2 rounded-full">
+                          <span
                             onClick={() => handleQuantityChange(item.id, -1)}
-                            className="text-[#247017] font-extrabold !bg-gray-100"
+                            className="!text-[#247017] font-extrabold w-5 h-5 flex items-center justify-center bg-cover bg-center"
+                            style={{ backgroundImage: `url(${rondIcon})` }}
                           >
                             -
-                          </button>
-                          <span className="mx-2 font-extrabold text-sm text-[#247017]">
+                          </span>
+                          <span className="font-extrabold text-sm !text-[#247017]">
                             {item.quantity}
                           </span>
-                          <button
+                          <span
                             onClick={() => handleQuantityChange(item.id, 1)}
-                            className="text-[#247017] font-extrabold !bg-gray-100"
+                            className="!text-[#247017]  font-extrabold w-5 h-5 flex items-center justify-center bg-cover bg-center"
+                            style={{
+                              backgroundImage: `url(${rondIcon})`,
+                              filter: "hue-rotate(45deg) brightness(1.5)",
+                            }}
                           >
                             +
-                          </button>
+                          </span>
                         </div>
                       </td>
-                      <td className="p-3 text-center font-extrabold text-base text-[#1D1D1D]">
+                      <td className="p-3 text-center font-extrabold text-base !text-[#1D1D1D]">
                         {item.price * item.quantity} XOF
                       </td>
                       <td className="p-3">
@@ -180,7 +186,7 @@ const Panier = () => {
                           onClick={() => handleDeleteItem(item.id)}
                           className="!bg-[#FF543E1A] p-3  items-center justify-center rounded-full "
                         >
-                          <Trash2 className="w-5 h-5 text-[#FF543E] " />
+                          <Trash2 className="w-5 h-5 ! text-[#FF543E] " />
                         </button>
                       </td>
                     </tr>

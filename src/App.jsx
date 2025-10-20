@@ -19,9 +19,8 @@ function App() {
           <Route path="/accueil" element={<Accueil />} />
           <Route path="/inscription" element={<Inscription />} />
           <Route path="/panier" element={<Panier />} />
-          <Route path="/footer" element={<Footer/>} />
-          <Route path="/details" element={<Details/>} />
-          <Route path="/nosproduits" element={<NosProduits/>} />
+          <Route path="/details" element={<Details />} />
+          <Route path="/nosproduits" element={<NosProduits />} />
           <Route path="/apropos" element={<Apropos />} />
         </Route>
       </Routes>

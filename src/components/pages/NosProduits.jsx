@@ -38,7 +38,7 @@ export default function NosProduits() {
         {/* Bloc gauche */}
         <div className="flex flex-col items-center text-center md:items-start md:text-left max-w-xl">
           <div className="relative mb-8">
-            <h2 className="mb-6 font-extrabold text-[#247017] font-[Nunito] text-5xl sm:text-6xl md:text-7xl leading-none tracking-wider">
+            <h2 className="mb-6 font-extrabold text-[#247017] font-nunito text-5xl sm:text-6xl md:text-7xl leading-none tracking-wider">
               Nos produits
             </h2>
             <img
@@ -48,7 +48,7 @@ export default function NosProduits() {
             />
           </div>
 
-          <p className="italic mb-12 px-4 py-2 rounded text-[#247017] font-[Nunito] text-base sm:text-lg md:text-xl font-medium leading-tight tracking-wide max-w-md">
+          <p className="italic mb-12 px-4 py-2 rounded text-[#247017] font-nunito text-base sm:text-lg md:text-xl font-medium leading-tight tracking-wide max-w-md">
             Les jus et cocktails naturels : Une explosion de bienfaits pour
             votre santé
           </p>
@@ -66,7 +66,7 @@ export default function NosProduits() {
 
       {/* Section 2: Texte descriptif */}
       <section className="w-full py-6 px-4 bg-[linear-gradient(180deg,rgba(36,112,23,0.1)_0%,rgba(255,255,255,0.1)_100%)]">
-        <p className="max-w-[1180px] mx-auto font-[Nunito] text-[20px] text-[#222222] text-center leading-[30px]">
+        <p className="max-w-[1180px] mx-auto font-nunito text-[20px] text-[#222222] text-center leading-[30px]">
           Découvrez nos saveurs uniques et explorez notre gamme de jus. Chez
           Festti de AS GREEN, nous transformons des fruits et légumes en
           boissons 100% pures, conçues pour revitaliser vos cellules et
@@ -85,7 +85,7 @@ export default function NosProduits() {
               alt="Tous les produits"
               className="w-[100px] h-[70px] mb-8 object-contain"
             />
-            <button className="absolute bottom-2 w-[115px] h-[28px] flex items-center justify-center !bg-[#247017] text-white rounded-[10px] font-semibold font-[Nunito] hover:bg-green-800 transition-colors">
+            <button className="absolute bottom-2 w-[115px] h-[28px] flex items-center justify-center !bg-[#247017] text-white rounded-[10px] font-semibold font-nunito hover:bg-green-800 transition-colors">
               Tous
             </button>
           </div>
@@ -107,7 +107,7 @@ export default function NosProduits() {
       </section>
 
       {/* Section 4: Caractéristiques - Grille de produits */}
-      <section className="w-screen h-full py-8 px-2  ">
+      <section className="w-full h-full py-8 px-2  ">
         <div className="max-w-[1100px] mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[30px]">
             {produits.map((produit) => (
@@ -139,16 +139,16 @@ export default function NosProduits() {
                   <p className="text-[15px] font-semibold text-[#1D1D1D]">
                     {produit.prix}
                   </p>
-                  <button className="!bg-green-100 p-2 rounded-full hover:bg-green-200 transition">
+                  <button className="!bg-green-100 rounded-full hover:bg-green-200 transition">
                     <img
                       src={iconPanier}
                       alt="Ajouter au panier"
-                      className="w-6 h-6"
+                      className="w-5 h-5"
                     />
                   </button>
                 </div>
                 {/* Bouton Payer */}
-                <button className="w-full h-[39px] !bg-[#247017] text-white rounded-[10px] font-semibold font-[Nunito] hover:bg-green-800 transition-colors px-[30px] py-[10px]">
+                <button className="w-full h-[39px] !bg-[#247017] text-white rounded-[10px] font-semibold font-nunito hover:bg-green-800 transition-colors px-[30px] py-[10px]">
                   Payer
                 </button>
               </div>

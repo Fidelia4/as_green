@@ -1,5 +1,6 @@
 import React, { useRef } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import feuilleComplet from "/src/assets/feuillecomplet.png";
 
 // --- Images principales ---
 import apropos from "/src/assets/apropos.png";
@@ -13,6 +14,8 @@ import galerie1 from "/src/assets/galerie1.png";
 import galerie2 from "/src/assets/galerie2.png";
 import galerie3 from "/src/assets/galerie3.png";
 import galerie4 from "/src/assets/galerie4.png";
+import ananapain from "/src/assets/ananapain.png";
+import ananasdg from "/src/assets/ananasdg.png";
 import usine from "/src/assets/usine.png";
 import iconcertification from "/src/assets/iconcertification.png";
 import remercier from "/src/assets/remercier.png";
@@ -26,6 +29,8 @@ import ananacoupe from "/src/assets/ananacoupe.png";
 import beforefooter from "/src/assets/beforefooter.png";
 import instagram from "/src/assets/Instagramme.png";
 import facebook from "/src/assets/facebook.png";
+import Contact from "../common/Contact";
+import Header from "../common/Header"; // Gardé pour l'instant, mais sera géré par Layout
 
 export default function Apropos() {
   const galleryRef = useRef(null);
@@ -81,8 +86,8 @@ export default function Apropos() {
   ];
 
   return (
-    <div className="w-screen h-screen bg-white flex flex-col items-center overflow-x-hidden">
-      {/* =========================== SECTION 1 : A PROPOS ============================ */}
+    <div className="w-screen min-h-screen bg-white flex flex-col items-center overflow-x-hidden">
+      {/* ========================== SECTION 1 : A PROPOS ============================ */}
       <div className="flex justify-center  px-4 sm:px-10 md:px-20 bg-[#FFFFFF]">
         <div className="relative w-screen  overflow-hidden">
           <img
@@ -92,10 +97,10 @@ export default function Apropos() {
           />
           <div className="absolute  inset-0 flex flex-col items-center justify-center text-center p-4 sm:p-8">
             <div className="bg-white/50 rounded-lg p-6 sm:p-8 md:p-10">
-              <h1 className="font-[Nunito] font-bold italic text-4xl sm:text-5xl md:text-[60px] text-[#ffffff] mb-6">
+              <h1 className="font-nunito font-bold italic text-4xl sm:text-5xl md:text-[60px] text-[#ffffff] mb-6">
                 Bienvenue chez AS.GREEN
               </h1>
-              <p className="font-[Nunito] text-base sm:text-lg md:text-[20px] text-[#ffffff] max-w-4xl leading-tight md:leading-normal">
+              <p className="font-nunito text-base sm:text-lg md:text-[20px] text-[#ffffff] max-w-4xl leading-tight md:leading-normal">
                 AS GREEN SARL est une entreprise agroalimentaire Béninoise
                 implantée dans la commune <br /> d’ALLADA et qui valorise
                 l’ananas pain de sucre et légumes en jus, cocktails, pâte
@@ -116,7 +121,7 @@ export default function Apropos() {
         <div className="flex flex-col items-center lg:items-start gap-12">
           <div className="flex flex-col lg:flex-row items-start gap-10">
             {/* L'image est maintenant à gauche et le texte est superposé dessus */}
-            <div className="relative w-full max-w-[600px]">
+            <div className="relative w-full max-w-[600px] ml-18">
               <img
                 src={membres}
                 alt="Membres"
@@ -125,30 +130,37 @@ export default function Apropos() {
 
               {/* Bloc texte poussé beaucoup à droite */}
               <div className="absolute inset-0  flex items-center justify-end  mt-42">
-                <div className="text-white p-4 md:w-3/4   rounded-lg relative right-[-350px] mb-12">
-                  <h2 className="font-[Nunito] font-bold text-3xl md:text-3xl text-[#222222] mb-4 mt-2">
-                    Une histoire courte
-                  </h2>
-                  <p className="font-[Nunito] text-[15px] leading-[22px] tracking-[.02em] text-[#222222]   max-w-[1208px] ">
-                    L’usine AS GREEN se consacre à la production de jus d’ananas
-                    conditionné en canette et en bouteille. Elle prévoit
-                    l’installation d’une ligne complète de production d’une
-                    capacité de deux tonnes d’ananas par heure. Cette ligne
-                    comprend: <br /> • Ligne de traitement des fruits (lavage,
-                    découpe, extraction, pasteurisation). <br /> • Ligne de
-                    conditionnement (remplissage, sertissage, étiquetage) <br />
-                    • Equipements auxiliaires (stérilisation, nettoyage CIP, air
-                    comprimé, contrôle qualité). <br /> <br /> L’objectif
-                    stratégique de l’usine est de produire un jus de qualité
-                    supérieure, conforme aux standards internationaux, pour
-                    approvisionner aussi bien le marché local que l’exportation
-                    vers la sous-région.
-                  </p>
+                <div className="p-4 md:w-3/4 rounded-lg relative right-[-320px] mb-18">
+                  <img
+                    src={feuilleComplet}
+                    alt="Décoration feuille"
+                    className="absolute -bottom-10 top-72 left-4/8 -translate-x-2/3 w-4/6 max-w-2xl h-auto z-0"
+                  />
+                  <div className="relative z-10">
+                    <h2 className="font-nunito font-bold text-3xl md:text-3xl text-[#222222] mb-4 mt-10">
+                      Une histoire courte
+                    </h2>
+                    <p className="font-nunito text-[14px] leading-[20px] tracking-[.03em] text-[#222222]   max-w-[1208px] ">
+                      L’usine AS GREEN se consacre à la production de jus
+                      d’ananas conditionné en canette et en bouteille. Elle
+                      prévoit l’installation d’une ligne complète de production
+                      d’une capacité de deux tonnes d’ananas par heure. Cette
+                      ligne comprend: <br /> • Ligne de traitement des fruits
+                      (lavage, découpe, extraction, pasteurisation). <br /> •
+                      Ligne de conditionnement (remplissage, sertissage,
+                      étiquetage) <br /> • Equipements auxiliaires
+                      (stérilisation, nettoyage CIP, air comprimé, contrôle
+                      qualité). <br /> <br /> L’objectif stratégique de l’usine
+                      est de produire un jus de qualité supérieure, conforme aux
+                      standards internationaux, pour approvisionner aussi bien
+                      le marché local que l’exportation vers la sous-région.
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-          <p className="font-[Nunito] text-[15px] leading-[22px] tracking-[.02em] text-[#222222] p-2 rounded-lg max-w-[1208px]">
+          <p className="font-nunito mb-8 text-[15px] leading-[22px] tracking-[.02em] text-[#222222] p-2 rounded-lg max-w-[1208px]">
             Fondée en 2010 entant qu’établissement, s’est convertie en Sarl en
             2016, Ayant son siège à Abomey Calavi AS GREEN a délocalisée son
             site de production sur ALLADA sur un domaine de plus d’un hectare,
@@ -172,7 +184,7 @@ export default function Apropos() {
 
         <div className="flex flex-col lg:flex-row justify-between gap-5 ">
           <div className="w-[578px] bg-[#7891031A] rounded-lg p-5 text-[#222222] ">
-            <p className="font-[Nunito] text-[15px] ">
+            <p className="font-nunito text-[15px] ">
               FESTTI: un jus d'ananas authentique élaboré de manière saine à
               partir de la variété Pain de sucre et conditionné en formats
               canettes (320 ml), bouteilles (30 cl) et poches (de 1 à 25 L) pour
@@ -184,7 +196,7 @@ export default function Apropos() {
           </div>
 
           <div className="w-[713px] bg-[#7891031A] rounded-lg p-6 text-[#222222]">
-            <p className="font-[Nunito] text-[15px]">
+            <p className="font-nunito text-[15px]">
               AS GREEN valorise l’ananas béninois à travers d’autres créations
               uniques et savoureuses : <br /> • La pâte concentrée d’ananas
               frais, spécialement conçue comme base idéale pour smoothies,
@@ -201,23 +213,28 @@ export default function Apropos() {
       </div>
 
       {/* =========================== SECTION 3 : MISSION / VISION / VALEURS ============================ */}
-      <div className="w-full mb-2 py-6 px-10 flex flex-col !lg:flex-row justify-between items-center gap-6">
+      <div className="relative w-full mb-2 py-4 px-8 flex flex-col !lg:flex-row justify-between items-center gap-6">
         <div className="flex flex-col lg:flex-row gap-6">
+          <img
+            src={ananapain}
+            alt="Ananas pain de sucre"
+            className="absolute top-0 left-1 w-38 h-auto -translate-y-1/4 opacity-80"
+          />
           <img
             src={mission}
             alt="Mission"
-            className="rounded-lg w-[380px] h-[380px]"
+            className="rounded-lg w-[400px] h-[380px]"
           />
 
           <img
             src={vision}
             alt="Vision"
-            className="rounded-lg w-[380px] h-[380px]"
+            className="rounded-lg w-[400px] h-[380px]"
           />
           <img
             src={valeur}
             alt="Valeur"
-            className="rounded-lg w-[380px] h-[380px]"
+            className="rounded-lg w-[400px] h-[380px]"
           />
         </div>
       </div>
@@ -232,11 +249,11 @@ export default function Apropos() {
           </div>
         </div>
 
-        <div className="text-left text-[#222222] w-[615px]">
-          <h2 className="font-[Nunito] font-extrabold text-[41px] mb-4">
+        <div className="relative text-left text-[#222222] w-[615px]">
+          <h2 className="font-nunito font-extrabold text-[41px] mb-4">
             Mots du DG
           </h2>
-          <p className="font-[Nunito] text-[15px]">
+          <p className="font-nunito text-[15px] relative z-10">
             AS GREEN trouve ses racines dans la passion de sa fondatrice, Madame
             KOUGBLA Clémence, pour les produits naturels. <br /> <br />
             Installée dans la commune d’Allada, AS GREEN se distingue par sa
@@ -244,21 +261,25 @@ export default function Apropos() {
             être des consommateurs conditionner dans diffèrent emballage et
             aussi atténuer les pertes poste récolte des producteurs.
           </p>
+          <img
+            src={ananasdg}
+            alt="Ananas dg"
+            className="absolute -bottom-16 right-0 w-48 h-auto -z-0 opacity-70"
+          />
         </div>
       </div>
 
       {/* ========================== SECTION 5 : GALERIE ============================ */}
-      <div className="w-full bg-[#7891031A] py-10 px-10 lg:px-20">
-        <div className="max-w-7xl mx-auto">
-          <div className="mb-8 text-left">
-            <h2 className="text-[40px] font-semibold text-[#222222] leading-none tracking-wider mb-3 font-[Nunito]">
-              Nos galeries
-            </h2>
-            <div className="w-[249px] h-[10px] !bg-[#789103]"></div>
-          </div>
+      <div className="w-full bg-[#7891031A] py-10">
+        <div className="mb-8 text-left max-w-7xl mx-auto px-10 lg:px-20">
+          <h2 className="text-[40px] font-semibold text-[#222222] leading-none tracking-wider mb-3 font-nunito">
+            Nos galeries
+          </h2>
+          <div className="w-[249px] h-[10px] !bg-[#789103]"></div>
+        </div>
 
-          <div className="relative flex items-center">
-            <div ref={galleryRef} className="flex gap-6 overflow-x-hidden">
+        <div className="relative flex items-center">
+          <div ref={galleryRef} className="flex gap-6 overflow-x-hidden px-10 lg:px-20 ">
               {[
                 galerie1,
                 usine,
@@ -273,35 +294,34 @@ export default function Apropos() {
                   key={i}
                   src={img}
                   alt={`Galerie ${i + 1}`}
-                  className="w-[330px] h-[398px] rounded-lg object-cover flex-shrink-0"
+                  className="w-[230px] h-[298px] rounded-lg object-cover flex-shrink-0"
                 />
               ))}
-            </div>
-            <div className="absolute w-full flex justify-between px-4 pointer-events-none">
-              <button
-                onClick={() => handleScroll("left")}
-                className="pointer-events-auto w-[48px] h-[48px] !bg-[#247017] !rounded-full flex items-center justify-center shadow-[0px_4px_4px_0px_#00000040] hover:bg-green-800 transition-colors"
-              >
-                <ChevronLeft className="w-8 h-8 text-white" strokeWidth={12} />
-              </button>
-              <button
-                onClick={() => handleScroll("right")}
-                className="pointer-events-auto w-[48px] h-[48px] !bg-[#247017] !rounded-full flex items-center justify-center shadow-[0px_4px_4px_0px_#00000040] hover:bg-green-800 transition-colors"
-              >
-                <ChevronRight className="w-8 h-8 text-white" strokeWidth={12} />
-              </button>
-            </div>
+          </div>
+          <div className="absolute w-full flex justify-between px-4 pointer-events-none top-1/2 -translate-y-1/2">
+            <button
+              onClick={() => handleScroll("left")}
+              className="pointer-events-auto w-[48px] h-[48px] !bg-[#247017] !rounded-full flex items-center justify-center shadow-[0px_4px_4px_0px_#00000040] hover:bg-green-800 transition-colors"
+            >
+              <ChevronLeft className="w-8 h-8 text-white" strokeWidth={12} />
+            </button>
+            <button
+              onClick={() => handleScroll("right")}
+              className="pointer-events-auto w-[48px] h-[48px] !bg-[#247017] !rounded-full flex items-center justify-center shadow-[0px_4px_4px_0px_#00000040] hover:bg-green-800 transition-colors"
+            >
+              <ChevronRight className="w-8 h-8 text-white" strokeWidth={12} />
+            </button>
           </div>
         </div>
       </div>
 
       {/* ============================ SECTION 6 : CERTIFICATIONS ============================ */}
       <div className="w-full py-14 px-20">
-        <h2 className="text-[41px] font-extrabold !text-[#789103] mb-10">
+        <h2 className="text-[38px] font-extrabold !text-[#789103] mb-10 items-center flex justify-center tracking-wider font-nunito">
           Nos certifications
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {certificationsData.map((cert, index) => (
             <div
               key={index}
@@ -309,11 +329,11 @@ export default function Apropos() {
             >
               <div className="flex items-center gap-4 ">
                 <img src={cert.icon} alt="certification" className="w-[52px]" />
-                <h3 className="font-[Nunito] text-[18px] font-extrabold text-[#789103] truncate">
+                <h3 className="font-nunito text-[18px] font-extrabold text-[#789103] truncate">
                   {cert.title}
                 </h3>
               </div>
-              <p className="text-[15px] font-[Nunito] text-[#222222] leading-tight mb-12">
+              <p className="text-[15px] font-nunito text-[#222222] leading-tight mb-12">
                 {cert.description}
               </p>
             </div>
@@ -328,7 +348,7 @@ export default function Apropos() {
           <img
             src={ananacoupe}
             alt="Ananas en fond"
-            className="absolute bottom-15 left-2/3 -translate-x-1/2 w-1/5 max-w-xl h-auto  z-0"
+            className="absolute bottom-15 left-7/8 -translate-x-1/2 w-1/5 max-w-xl h-auto  z-0"
           />
           <div className="relative z-10">
             <div className="max-w-fit mt-8">
@@ -338,7 +358,7 @@ export default function Apropos() {
               </h2>
               <div className="w-[550px] h-[10px] bg-[#789103]"></div>
             </div>
-            <p className="leading-[30px] font-[Nunito] text-[15px] mt-5">
+            <p className="leading-[30px] font-nunito text-[15px] mt-5">
               Le cluster AS GREEN, basé à Allada, regroupe près de 700
               producteurs dont 80 femmes unis autour d’une même ambition :
               valoriser l’ananas béninois et tout types de fruits et légumes
@@ -382,72 +402,7 @@ export default function Apropos() {
       </section>
 
       {/* ============================ SECTION 8 : CONTACT ET CARTE ============================ */}
-      <section
-        style={{
-          backgroundImage: `url(${beforefooter})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-        }}
-        className="w-full px-10 lg:px-20 py-10 flex flex-col lg:flex-row justify-center gap-12 lg:gap-[82px]"
-      >
-        {/* Partie gauche */}
-        <div className="w-full lg:w-[615px] flex flex-col gap-8 text-white">
-          {/* Formulaire contact */}
-          <div className="w-full bg-transparent flex flex-col gap-4 mt-10">
-            <h3 className="font-[Nunito] !text-[40px] font-bold !text-[#434343] ">
-              Nous contacter
-            </h3>
-            <p className="text-[16px] text-[#000000]  ">
-              Une question, un besoin ? Notre équipe est à votre écoute.
-            </p>
-
-            <form className="flex flex-col gap-4 w-full max-w-[661px]">
-              <input
-                type="text"
-                placeholder="Votre mail de réception"
-                className="w-full h-[50px] px-5 rounded-lg border border-gray-400 bg-transparent text-[#434343] placeholder-gray-400"
-              />
-              <input
-                type="text"
-                placeholder="Numéro de téléphone"
-                className="w-full h-[50px] px-5 rounded-lg border border-gray-400 bg-transparent text-[#434343]  placeholder-gray-400"
-              />
-              <input
-                type="text"
-                placeholder="Objet"
-                className="w-full h-[50px] px-5 rounded-lg border border-gray-400 bg-transparent text-[#434343] placeholder-gray-400"
-              />
-              <textarea
-                placeholder="Message"
-                rows="4"
-                className="w-full px-5 py-3 rounded-lg border border-gray-400 bg-transparent text-[#434343] placeholder-gray-400"
-              ></textarea>
-              <button
-                type="submit"
-                className="w-full h-[50px] !bg-[#247017] text-white rounded-lg font-semibold"
-              >
-                Envoyer
-              </button>
-            </form>
-
-            <div className="flex gap-10 mt-5 ml-55 ">
-              <img src={facebook} alt="Facebook" className="w-8 h-8" />
-              <img src={instagram} alt="Instagram" className="w-8 h-8" />
-            </div>
-          </div>
-        </div>
-
-        {/* Partie droite */}
-        <div className="w-full lg:w-[661px] flex flex-col gap-6">
-          <div className="w-full h-[568px] rounded-md overflow-hidden">
-            <img
-              src={cartemap}
-              alt="Carte localisation"
-              className="w-full h-full object-cover"
-            />
-          </div>
-        </div>
-      </section>
+      <Contact />
     </div>
   );
 }

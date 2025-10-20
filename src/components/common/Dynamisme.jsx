@@ -1,8 +1,8 @@
-import ananacoupe from "../../assets/images/ananahero1.png";
 import deuxananaspain from "../../assets/deuxananaspain.png";
 import dyna from "../../assets/dyna.png";
 import misme from "../../assets/misme.png";
 import dynamisme from "../../assets/dynamisme.png";
+import ananacoupe from "/src/assets/ananacoupe.png"; // J'ai gardé cette ligne et supprimé la première
 
 export default function Dynamisme() {
   return (
@@ -18,7 +18,7 @@ export default function Dynamisme() {
         <img
           src={ananacoupe}
           alt="Ananas en fond"
-          className="absolute bottom-15 left-1/2 -translate-x-1/2 w-1/5 max-w-xl h-auto  z-0"
+          className="absolute bottom-15 left-2/3 -translate-x-1/2 w-1/5 max-w-xl h-auto  z-0"
         />
         <div className="relative z-10">
           <div className="max-w-fit mt-8">

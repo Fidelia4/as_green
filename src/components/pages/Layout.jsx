@@ -1,12 +1,18 @@
 import React from "react";
 import { Outlet } from "react-router-dom";
+import Header from "../common/Header";
+import Footer from "../common/Footer";
 
 const Layout = () => {
   return (
-    <div className="bg-gradient-to-b from-[#2470171A] to-[#45D62C00] min-h-screen">
-      {/* Ici, vous pourrez ajouter votre Navbar */}
-      <Outlet /> {/* C'est ici que le contenu de vos pages s'affichera */}
-      {/* Et ici, votre Footer */}
+    // Utilisation de flex-col pour que le footer se place en bas
+    <div className="flex flex-col min-h-screen bg-[#F7FAEF] overflow-x-hidden">
+      <Header />
+      {/* flex-grow permet au contenu principal de prendre toute la place disponible */}
+      <main className="flex-grow">
+        <Outlet />
+      </main>
+      <Footer />
     </div>
   );
 };

@@ -10,9 +10,9 @@ const bgImages = [ellipse10, ellipse11, ellipse, ellipse13, ellipse12];
 export default function JusCocktailSection() {
   return (
     // Section Nos jus & cocktails
-    <div className="max-w-7xl w-full mx-auto px-4 py-8">
+    <div className="max-w-6xl w-full mx-auto px-4 py-8">
       <div className=" mb-5">
-        <h2 className="text-2xl sm:text-2xl font-[Nunito]  font-bold text-gray-800 inline-block relative">
+        <h2 className="text-2xl sm:text-2xl font-nunito  font-bold text-gray-800 inline-block relative">
           Nos jus & cocktails
           <div className="absolute top-8 left-0 right-0 h-2  bg-[#789103]"></div>
         </h2>
@@ -25,7 +25,7 @@ export default function JusCocktailSection() {
           {gammesData.map((gamme, index) => (
             <div key={gamme.id} className="flex flex-col items-center">
               <div
-                className="relative z-10 w-16 h-16  flex items-center justify-center mb-4 shadow-md bg-cover bg-center"
+                className="relative z-20 w-25 h-25  flex items-center justify-center mb-4  bg-cover bg-center"
                 style={{ backgroundImage: `url(${bgImages[index]})` }}
               >
                 <span

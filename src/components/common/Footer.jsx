@@ -1,16 +1,16 @@
 import React from "react";
-import { FaFacebookF, FaInstagram } from "react-icons/fa";
 import imgdfooter from "../../assets/imgdfooter.png";
 import imggfooter from "../../assets/imggfooter.png";
+import facebook from "../../assets/facebook.png";
+import instagram from "../../assets/Instagramme.png";
 
 const Footer = () => {
   return (
-    <footer className="w-screen bg-gradient-to-b from-[#789103] to-[#247017] text-white p-5 flex justify-around items-center flex-wrap">
-      <div className="text-sm">
-        <img src={imgdfooter} alt="AsGreen Logo" className="h-[50px] mb-2.5" />
-        <h3>AsGreen's headquarter</h3>
+    <footer className="w-screen  bg-gradient-to-b from-[#789103] to-[#247017] text-white p-5 flex justify-around items-center flex-wrap">
+       <img src={imgdfooter} alt="AsGreen Logo" className="h-[50px] mb-2.5 " />
+      <div className="text-sm mt-10">
         <p>
-          <strong>Siège social d'asgreen</strong>
+          <h3>Siège social d'asgreen</h3>
           <br />
           Tel: +1 617 894 9352
           <br />
@@ -23,32 +23,34 @@ const Footer = () => {
           Ab-Calavi
         </p>
       </div>
-      <div className="text-sm">
+      <div className="text-sm mb-4">
         <h3>Nos réseaux</h3>
-        <div className="flex gap-2.5 mt-2">
+        <div className="flex flex-col gap-3 mt-2">
           <a
             href="https://facebook.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-white"
+            className="flex items-center gap-2 !text-white"
           >
-            <FaFacebookF size={24} />
+            <img src={facebook} alt="Facebook" className="w-6 h-6 " />
+            <span>Facebook</span>
           </a>
           <a
             href="https://instagram.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-white" 
+            className="flex items-center gap-2 !text-white"
           >
-            <FaInstagram size={24} />
+            <img src={instagram} alt="Instagram" className="w-6 h-6 !text-white" />
+            <span>Instagram</span>
           </a>
         </div>
       </div>
-      <div className="text-sm">
+      <div className="text-sm mb-8 ">
         <h3>Mention légal</h3>
         <ul className="list-none p-0">
           <li>
-            <a href="#conditions" className="!text-white underline">
+            <a href="#conditions" className="!text-white underline ">
               Politiques de confidentialité
             </a>
           </li>
@@ -58,7 +60,7 @@ const Footer = () => {
             </a>
           </li>
           <li>
-            <a href="#about" className="!text-white underline">
+            <a href="#/Apropos" className="!text-white underline">
               About Us
             </a>
           </li>
@@ -66,10 +68,9 @@ const Footer = () => {
       </div>
       <div className="hidden md:block">
         <img
-         
           src={imggfooter}
           alt="AsGreen Products"
-          className="h-[150px]"
+          className="h-[220px] -mb-18"
         />
       </div>
       <p className="text-center w-full mt-5 text-xs">

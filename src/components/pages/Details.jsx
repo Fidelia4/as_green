@@ -12,8 +12,6 @@ import jusjus from "../../assets/jusjus.png";
 import jussachet from "../../assets/jussachet.png";
 import iconPanier from "../../assets/iconpanier.png";
 
-
-
 export default function Details() {
   // Définition de l'objet pour le produit principal
   const item = {
@@ -61,7 +59,7 @@ export default function Details() {
   ];
 
   return (
-    <div className="min-h-screen w-screen bg-gradient-to-b from-[#2470171A] to-[#45D62C00] p-8 font-sans">
+    <div className="min-h-screen w-full bg-gradient-to-b from-[#2470171A] to-[#45D62C00] p-4 sm:p-8 font-sans">
       {/* Section principale */}
       <div className="max-w-6xl mx-auto backdrop-blur-sm rounded-2xl p-8 flex flex-col lg:flex-row gap-4">
         {/* Image produit */}
@@ -176,8 +174,7 @@ export default function Details() {
                   src={iconPanier}
                   alt="Icône panier"
                   className="w-5 h-5 object-contain"
-                      />
-                      
+                />
               </div>
 
               {/* Bouton Payer */}

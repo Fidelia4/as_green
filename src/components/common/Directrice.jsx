@@ -26,10 +26,10 @@ export default function Directrice() {
 
       {/* Texte "Mots du DG" */}
       <div className="text-left text-[#222222] max-w-[615px] z-10">
-        <h2 className="font-[Nunito] font-extrabold text-3xl lg:text-[41px] mb-4">
+        <h2 className="font-nunito font-extrabold text-3xl lg:text-[41px] mb-4">
           Mots du DG
         </h2>
-        <p className="font-[Nunito] text-sm lg:text-base">
+        <p className="font-nunito text-sm lg:text-base">
           AS GREEN trouve ses racines dans la passion de sa fondatrice, Madame
           KOUGBLA Clémence, pour les produits naturels. <br /> <br />
           Installée dans la commune d’Allada, AS GREEN se distingue par sa

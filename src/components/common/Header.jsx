@@ -1,25 +1,52 @@
 import React, { useState } from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation, useNavigate } from "react-router-dom";
+import iconPanier from "/src/assets/iconpanier.png";
 
 const navLinks = [
   { label: "Accueil", to: "/accueil" },
-  { label: "À propos", to: "/about" },
-  { label: "Nos produits", to: "/produits" },
-  { label: "Contactez-nous", to: "/contact" },
+  { label: "À propos", to: "/Apropos" },
+  { label: "Nos produits", to: "/NosProduits" },
 ];
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const handleContactClick = (e) => {
+    setMenuOpen(false); // Ferme le menu mobile
+    const currentPath = location.pathname;
+
+    // Si on est déjà sur une page avec une section contact
+    if (currentPath === "/accueil" || currentPath === "/Apropos") {
+      e.preventDefault(); // Empêche la navigation
+      const contactSection = document.getElementById("contact");
+      if (contactSection) {
+        contactSection.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    } else {
+      // Si on est sur une autre page, on navigue vers l'accueil puis on scroll
+      e.preventDefault();
+      navigate("/accueil");
+      // On attend un peu que la navigation se fasse avant de scroller
+      setTimeout(() => {
+        const contactSection = document.getElementById("contact");
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }, 100); // Un petit délai peut être nécessaire
+    }
+  };
 
   return (
     <>
       <header className="fixed top-0 left-0 w-full z-40 shadow-sm bg-white  font-[Nunito] backdrop-blur-sm">
-        <div className="flex bg-[#2470171A] justify-between items-center px-4 sm:px-8 lg:px-[59px] py-4 sm:py-5">
+        <div className="flex bg-[#2470171A] justify-between items-center px-4 sm:px-8 lg:px-[59px] py-2 sm:py-3">
           {/* Logo */}
           <img
             src="./src/assets/images/logo.png"
             alt="Logo"
-            className="h-12 sm:h-14 lg:h-16 z-50"
+            className="h-10 sm:h-12 z-50"
           />
 
           {/* Hamburger menu */}
@@ -58,8 +85,8 @@ export default function Header() {
                     className={({ isActive }) =>
                       `${
                         isActive
-                          ? "font-bold text-[#789103]"
-                          : "font-normal text-[#789103]"
+                          ? "font-bold !text-[#247017]"
+                          : "font-normal !text-[#789103]"
                       } text-lg sm:text-xl transition-all`
                     }
                     onClick={() => setMenuOpen(false)}
@@ -69,9 +96,9 @@ export default function Header() {
                       <>
                         {label}
                         <span
-                          className={`block mx-auto mt-1 h-1 w-2 rounded-full transition-all 
+                          className={`block mx-auto mt-1 h-2 w-2 rounded-full transition-all 
                           ${
-                            isActive ? "bg-[#789103] opacity-100" : "opacity-0"
+                            isActive ? "bg-[#247017] opacity-100" : "opacity-0"
                           }`}
                         />
                       </>
@@ -79,6 +106,19 @@ export default function Header() {
                   </NavLink>
                 </li>
               ))}
+              {/* Lien Contact avec logique de scroll */}
+              <li>
+                <a
+                  href="#contact"
+                  onClick={handleContactClick}
+                  className="font-normal !text-[#789103] text-lg sm:text-xl transition-all"
+                >
+                  Contact
+                  <span
+                    className={`block mx-auto mt-1 h-2 w-2 rounded-full transition-all opacity-0`}
+                  />
+                </a>
+              </li>
             </ul>
           </nav>
 
@@ -86,7 +126,7 @@ export default function Header() {
           <div className="hidden sm:flex items-center gap-x-4">
             <NavLink
               to="/"
-              className="text-[#789103] font-semibold hover:underline text-lg transition"
+              className="!text-[#789103] font-semibold hover:underline text-lg transition"
             >
               Obtenir un échantillon
             </NavLink>
@@ -95,12 +135,19 @@ export default function Header() {
               alt="Avatar"
               className="w-8 h-8 sm:w-10 sm:h-10 rounded-full border-2 border-[#247017] object-cover"
             />
+            <NavLink
+              to="/panier"
+              className="p-3 rounded-full hover:bg-green-800 transition"
+              aria-label="Voir le panier"
+            >
+              <img src={iconPanier} alt="Icône du panier" className="w-6 h-6" />
+            </NavLink>
           </div>
         </div>
       </header>
 
       {/* Espace sous la nav fixée */}
-      <div className="h-20 sm:h-[72px]"></div>
+      <div className="h-[56px] sm:h-[72px]"></div>
     </>
   );
 }

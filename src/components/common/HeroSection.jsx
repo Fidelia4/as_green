@@ -8,12 +8,12 @@ import feuilleImg from "../../assets/feuille.png";
 
 export default function HeroSection() {
   return (
-    <section className="w-full bg-[#2470171A] mx-auto align-middle relative mt-20">
+    <section className="w-full bg-[#2470171A] mx-auto align-middle relative">
       <div className="flex max-w-7xl mx-auto px-6 py-10 flex-col-reverse md:flex-row items-center justify-between sm:px-6 md:px-12  min-h-[420px] sm:py-10 relative">
         {/* Partie gauche */}
 
         <div className="flex flex-col gap-5 w-full md:max-w-lg z-10">
-          <p className="text-[#247017] text-[32px] font-[Nunito] italic leading-none tracking-[.05em]">
+          <p className="text-[#247017] text-[32px] font-nunito italic leading-none tracking-[.05em]">
             Savourer la fraîcheur avec
           </p>
           <img
@@ -22,7 +22,7 @@ export default function HeroSection() {
             className="w-34 sm:w-28 md:w-42 mb-2"
           />
           <div className="flex flex-col gap-5 text[14px] sm:text-sm ">
-            <h1 className="text-[#247017] font-bold text-xl sm:text-3xl lg:text-4xl leading-tight font-[Nunito] italic">
+            <h1 className="text-[#247017] font-bold text-xl sm:text-3xl lg:text-4xl leading-tight font-nunito italic">
               Les jus et cocktails naturels:
               <br />
               <span className="font-bold text-[#247017] italic">
@@ -33,7 +33,7 @@ export default function HeroSection() {
             </h1>
             <a
               href="#produits"
-              className="bg-[#247017] !text-white text-base sm:text-lg px-6 py-3 rounded-lg w-fit hover:bg-[#2e6b2c] transition font-[Nunito] flex items-center gap-3"
+              className="bg-[#247017] !text-white text-base sm:text-lg px-6 py-3 rounded-lg w-fit hover:bg-[#2e6b2c] transition font-nunito flex items-center gap-3"
             >
               <span>Découvrir nos produits</span>
               <img src={troisVector} alt="flèches" className="h-5 w-auto" />
@@ -45,7 +45,7 @@ export default function HeroSection() {
               alt="100% Naturel Icon"
               className="w-16 sm:w-20 "
             />
-            <span className="text-[#247017] italic  tracking-wide text-sm sm:text-base font-[Nunito]">
+            <span className="text-[#247017] italic  tracking-wide text-sm sm:text-base font-nunito">
               GOUT ET QUALITÉ NATURELS
             </span>
           </div>
