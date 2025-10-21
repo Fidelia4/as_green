@@ -100,7 +100,7 @@ const Panier = () => {
           </div>
 
           <div className="flex flex-col lg:flex-row gap-8">
-            <div className="w-full lg:w-2/3 !bg-white p-6 rounded-lg">
+            <div className="w-full lg:w-2/3  p-6 rounded-lg">
               <table className="w-full">
                 <thead>
                   <tr className="text-left text-lg font-semibold text-gray-600">
@@ -155,7 +155,7 @@ const Panier = () => {
                         </div>
                       </td>
                       <td className="p-3">
-                        <div className="flex items-center justify-center gap-4 !bg-[#F3F9F2] w-fit px-3 py-2 rounded-full">
+                        <div className="flex items-center justify-center gap-4 !bg-[#add4a6] w-fit px-3 py-2 rounded-full">
                           <span
                             onClick={() => handleQuantityChange(item.id, -1)}
                             className="!text-[#247017] font-extrabold w-5 h-5 flex items-center justify-center bg-cover bg-center"

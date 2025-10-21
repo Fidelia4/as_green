@@ -70,6 +70,7 @@ export default function Details() {
             className="w-85 h-auto object-contain"
           />
         </div>
+     
 
         {/* Détails produit */}
         <div className="flex-1">
@@ -146,14 +147,19 @@ export default function Details() {
           {produitsSimilaires.map((produit) => (
             <div
               key={produit.id}
-              className="bg-[#F5FAF5] border border-[#CFE5CF] rounded-xl p-4 hover:shadow-md transition flex flex-col items-center"
+              className="bg-white rounded-[20px] shadow-md p-4 flex flex-col hover:shadow-lg transition-shadow"
             >
               {/* Image produit */}
-              <img
+         
+              <div className="w-full h-[150px] !bg-gray-300 rounded-lg mb-4 flex items-center justify-center">
+                
+                     <img
                 src={produit.image}
                 alt={produit.nom}
-                className="w-100 h-28 object-contain mb-3"
+                className="h-full w-auto object-contain"
               />
+                </div>
+              
 
               {/* Titre et description */}
               <div className="text-left w-full px-2">
@@ -167,14 +173,16 @@ export default function Details() {
 
               {/* Prix et icône */}
               <div className="flex justify-between items-center w-full px-1 mb-8">
-                <p className="text-[15px] font-semibold text-[#1D1D1D]  ">
+                <p className="text-[15px] font-semibold text-[#1D1D1D] ">
                   {produit.prix}
                 </p>
-                <img
+              <button className="!bg-green-100 rounded-full hover:bg-green-200 transition">
+                  <img
                   src={iconPanier}
-                  alt="Icône panier"
-                  className="w-5 h-5 object-contain"
-                />
+                  alt="Ajouter au panier"
+                  className="w-5 h-5"
+                  />
+              </button>
               </div>
 
               {/* Bouton Payer */}

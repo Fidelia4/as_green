@@ -125,7 +125,7 @@ export default function Apropos() {
               <img
                 src={membres}
                 alt="Membres"
-                className=" rounded-lg object-cover w-full mt-4"
+                className=" rounded-lg object-cover w-full mt-12"
               />
 
               {/* Bloc texte poussé beaucoup à droite */}
@@ -137,7 +137,7 @@ export default function Apropos() {
                     className="absolute -bottom-10 top-72 left-4/8 -translate-x-2/3 w-4/6 max-w-2xl h-auto z-0"
                   />
                   <div className="relative z-10">
-                    <h2 className="font-nunito font-bold text-3xl md:text-3xl text-[#222222] mb-4 mt-10">
+                    <h2 className="font-nunito font-bold text-3xl md:text-3xl text-[#222222] mb-4 mt-12">
                       Une histoire courte
                     </h2>
                     <p className="font-nunito text-[14px] leading-[20px] tracking-[.03em] text-[#222222]   max-w-[1208px] ">
