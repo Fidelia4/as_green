@@ -51,11 +51,11 @@ const Certification = () => {
         />
 
         {/* Right Side - Content */}
-        <div className="w-full md:w-7/12 flex flex-col justify-center gap-5">
-          <h2 className="font-nunito text-[31px] leading-none tracking-[.05em] !text-[#789103]">
+        <div className="w-full md:w-7/12 flex flex-col justify-center gap-2">
+          <h2 className="font-nunito text-[21px] leading-none tracking-[.05em] !text-[#789103]">
             Nos certifications
           </h2>
-          <div className="flex flex-col gap-5">
+          <div className="flex flex-col gap-2">
             {certifications.map((cert, index) => (
               <CertificationItem key={index} icon={cert.icon} text={cert.text} />
             ))}
