@@ -60,7 +60,7 @@ export default function IdentitySection() {
         <img
           src={souligneImg}
           alt="Soulignement décoratif"
-          className="mx-auto w-1/2 sm:w-1/3 md:w-1/3 h-full"
+          className="mx-auto w-[200px] sm:w-[220px] md:w-[540px] object-contain"
         />
       </div>
       <div className="max-w-2xl mx-auto text-center">

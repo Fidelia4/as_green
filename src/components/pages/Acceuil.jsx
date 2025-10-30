@@ -9,14 +9,14 @@ import Contact from "../common/Contact";
 
 const Accueil = () => {
   return (
-    <div className="bg-[#F7FAEF] min-h-screen w-full flex flex-col items-center">
+    <div className="bg-[#F7FAEF] min-h-screen  flex flex-col items-center">
       {/* Intro Hero */}
       <HeroSection />
       <IdentitySection />
       <JusCocktailSection />
       <Directrice />
       <Dynamisme />
-      <Certification />
+      <Certification/>
       <Contact />
       {/* Vous pouvez ajouter d'autres sections ici */}
     </div>

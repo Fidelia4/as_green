@@ -38,7 +38,7 @@ export default function NosProduits() {
         {/* Bloc gauche */}
         <div className="flex flex-col items-center text-center md:items-start md:text-left max-w-xl">
           <div className="relative mb-8">
-            <h2 className="mb-6 font-extrabold text-[#247017] font-nunito text-5xl sm:text-6xl md:text-7xl leading-none tracking-wider">
+            <h2 className="mb-6 font-extrabold text-[#247017] font-nunito text-3xl sm:text-4xl md:text-5xl leading-none tracking-wider">
               Nos produits
             </h2>
             <img
@@ -77,7 +77,7 @@ export default function NosProduits() {
 
       {/* Section 3: Cartes de catégories */}
       <section className="w-full py-12 px-4 ">
-        <div className="max-w-[1352px] min-h-[170px] mx-auto p-4 border flex flex-wrap items-center justify-center gap-[30px]">
+        <div className="max-w-[1352px] min-h-[170px] mx-auto  flex flex-wrap items-center justify-center gap-[20px]">
           {/* Carte 1: Bouton "Tous" */}
           <div className="relative w-[137px] h-[120px] !bg-white/40 rounded-[11px] border border-[#247017] flex items-center justify-center p-2">
             <img
@@ -139,14 +139,14 @@ export default function NosProduits() {
                   <p className="text-[15px] font-semibold text-[#1D1D1D]">
                     {produit.prix}
                   </p>
-                  <button className="!bg-green-100 rounded-full hover:bg-green-200 transition">
+                  <button className="!bg-green-100 !rounded-full hover:bg-green-200 transition">
                     <img
                       src={iconPanier}
                       alt="Ajouter au panier"
                       className="w-5 h-5"
                     />
                   </button>
-                </div>
+                </div> 
                 {/* Bouton Payer */}
                 <button className="w-full h-[39px] !bg-[#247017] text-white rounded-[10px] font-semibold font-nunito hover:bg-green-800 transition-colors px-[30px] py-[10px]">
                   Payer

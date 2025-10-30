@@ -22,17 +22,12 @@ export default function HeroSection() {
             className="w-34 sm:w-28 md:w-42 mb-2"
           />
           <div className="flex flex-col gap-5 text[14px] sm:text-sm ">
-            <h1 className="text-[#247017] font-bold text-xl sm:text-3xl lg:text-4xl leading-tight font-nunito italic">
+            <p className="text-[#247017] font-bold text-xl sm:text-2xl lg:text-3xl leading-tight font-nunito italic">
               Les jus et cocktails naturels:
-              <br />
-              <span className="font-bold text-[#247017] italic">
-                Une explosion de bienfaits
-                <br />
-                pour la santé
-              </span>
-            </h1>
+              Une explosion de bienfaits pour la santé
+            </p>
             <a
-              href="#produits"
+              href="/../NosProduits"
               className="bg-[#247017] !text-white text-base sm:text-lg px-6 py-3 rounded-lg w-fit hover:bg-[#2e6b2c] transition font-nunito flex items-center gap-3"
             >
               <span>Découvrir nos produits</span>

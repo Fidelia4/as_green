@@ -2,7 +2,7 @@ import React from "react";
 import beforefooter from "../../assets/beforefooter.png";
 import instagram from "../../assets/Instagramme.png";
 import facebook from "../../assets/facebook.png";
-import cartemap from "../../assets/cartemap.png";
+ import Map from "../common/Map"; // le chemin selon ton projet
 
 export default function Contact() {
   return (
@@ -63,15 +63,11 @@ export default function Contact() {
       </div>
 
       {/* Partie droite */}
-      <div className="w-full lg:w-[661px] flex flex-col gap-6">
-        <div className="w-full h-[568px] rounded-md overflow-hidden">
-          <img
-            src={cartemap}
-            alt="Carte localisation"
-            className="w-full h-full object-cover"
-          />
-        </div>
-      </div>
+
+<div className="w-full lg:w-1/2 flex justify-center lg:justify-center mt-14 ">
+  <Map />
+</div>
+
     </section>
   );
 }

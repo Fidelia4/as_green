@@ -16,14 +16,14 @@ function App() {
       <Routes>
         {/* Routes avec Header et Footer */}
         <Route element={<Layout />}>
-          <Route path="/accueil" element={<Accueil />} />
+          <Route path="/" element={<Accueil />} />
           <Route path="/panier" element={<Panier />} />
           <Route path="/details" element={<Details />} />
           <Route path="/nosproduits" element={<NosProduits />} />
           <Route path="/apropos" element={<Apropos />} />
         </Route>
         {/* Routes sans Header et Footer */}
-        <Route path="/" element={<Connexion />} />
+        <Route path="/connexion" element={<Connexion />} />
         <Route path="/inscription" element={<Inscription />} />
       </Routes>
     </Router>
